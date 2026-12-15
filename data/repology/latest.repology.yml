@@ -4,90 +4,91 @@
   visiblename: cmocka
   version: 2.0.4
   origversion: null
-  status: newest
+  status: outdated
   summary: Unit testing framework
   maintainers:
     - jue@crux.nu
-- repo: pld
+- repo: apertis_v2026
+  subrepo: v2026/development
   srcname: cmocka
-  visiblename: cmocka
-  version: 1.1.8
-  origversion: 1.1.8-1
-  status: outdated
-- repo: ptxdist
-  srcname: cmocka
-  visiblename: cmocka
-  version: 1.1.8
-  origversion: null
-  status: outdated
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: cmocka
-  binname: cmocka
-  visiblename: cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1
-  status: outdated
-  summary: Elegant unit testing framework for C with support for mock objects
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: multilib
-  srcname: lib32-cmocka
-  binname: lib32-cmocka
-  visiblename: lib32-cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1
-  status: outdated
-  summary: Elegant unit testing framework for C with support for mock objects
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: multilib
-  srcname: lib32-cmocka
-  binname: lib32-cmocka
-  visiblename: lib32-cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1
-  status: newest
-  summary: Elegant unit testing framework for C with support for mock objects
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: cmocka
-  binname: cmocka
-  visiblename: cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1
-  status: newest
-  summary: Elegant unit testing framework for C with support for mock objects
-  licenses:
-    - Apache-2.0
-- repo: conancenter
-  srcname: cmocka
-  visiblename: cmocka
-  version: 2.0.2
-  origversion: null
-  status: outdated
-- repo: conancenter
-  srcname: cmocka
-  visiblename: cmocka
-  version: 1.1.8
-  origversion: null
-  status: legacy
-- repo: crux_37
-  subrepo: opt
-  srcname: cmocka
+  binnames:
+    - cmocka-doc
+    - libcmocka0
+    - libcmocka-dev
   visiblename: cmocka
   version: 1.1.7
-  origversion: null
+  origversion: 1.1.7-3+apertis0
   status: outdated
-  summary: Unit testing framework
   maintainers:
-    - jue@crux.nu
+    - taffit@debian.org
+    - hefee@debian.org
+- repo: manjaro_unstable
+  subrepo: multilib
+  srcname: lib32-cmocka
+  binname: lib32-cmocka
+  visiblename: lib32-cmocka
+  version: 2.0.4
+  origversion: 2.0.4-1
+  status: outdated
+  summary: Elegant unit testing framework for C with support for mock objects
+  licenses:
+    - Apache-2.0
+- repo: apertis_v2024
+  subrepo: v2024/development
+  srcname: cmocka
+  binnames:
+    - cmocka-doc
+    - libcmocka0
+    - libcmocka-dev
+  visiblename: cmocka
+  version: 1.1.5
+  origversion: 1.1.5-2.1+apertis0
+  status: outdated
+  maintainers:
+    - taffit@debian.org
+    - hefee@debian.org
+- repo: cygwin
+  srcname: cmocka
+  binname: cmocka-debuginfo
+  visiblename: cmocka-debuginfo
+  version: 2.0.5
+  origversion: 2.0.5-1
+  status: newest
+  summary: C unit testing framework library
+  maintainers:
+    - brian.inglis@cygwin
+  licenses:
+    - Apache-2.0
+  categories:
+    - Debug
+- repo: cygwin
+  srcname: cmocka
+  binname: cmocka-doc
+  visiblename: cmocka-doc
+  version: 2.0.5
+  origversion: 2.0.5-1
+  status: newest
+  summary: C unit testing framework library
+  maintainers:
+    - brian.inglis@cygwin
+  licenses:
+    - Apache-2.0
+  categories:
+    - Devel
+- repo: cygwin
+  srcname: cmocka
+  binname: libcmocka-devel
+  visiblename: libcmocka-devel
+  version: 2.0.5
+  origversion: 2.0.5-1
+  status: newest
+  summary: C unit testing framework library
+  maintainers:
+    - brian.inglis@cygwin
+  licenses:
+    - Apache-2.0
+  categories:
+    - Devel
 - repo: adelie_current
   subrepo: user
   srcname: cmocka
@@ -326,6 +327,20 @@
     - jakub@jirutka.cz
   licenses:
     - Apache-2.0
+- repo: apertis_v2025
+  subrepo: v2025/development
+  srcname: cmocka
+  binnames:
+    - cmocka-doc
+    - libcmocka0
+    - libcmocka-dev
+  visiblename: cmocka
+  version: 1.1.5
+  origversion: 1.1.5-2.1+apertis0
+  status: outdated
+  maintainers:
+    - taffit@debian.org
+    - hefee@debian.org
 - repo: alpine_3_23
   subrepo: main
   srcname: cmocka
@@ -398,7 +413,7 @@
   visiblename: cmocka
   version: 2.0.4
   origversion: 2.0.4-r0
-  status: newest
+  status: outdated
   summary: An elegant unit testing framework for C with support for mock objects
   maintainers:
     - jakub@jirutka.cz
@@ -411,7 +426,7 @@
   visiblename: cmocka-dev
   version: 2.0.4
   origversion: 2.0.4-r0
-  status: newest
+  status: outdated
   summary: An elegant unit testing framework for C with support for mock objects (development files)
   maintainers:
     - jakub@jirutka.cz
@@ -479,7 +494,7 @@
   srcname: app-devel/cmocka
   binname: cmocka
   visiblename: cmocka
-  version: 1.1.7
+  version: 1.1.8
   origversion: null
   status: outdated
   summary: Unit testing framework for C with support for mock objects
@@ -501,48 +516,6 @@
   maintainers:
     - taffit@debian.org
     - hefee@debian.org
-- repo: apertis_v2024
-  subrepo: v2024/development
-  srcname: cmocka
-  binnames:
-    - cmocka-doc
-    - libcmocka0
-    - libcmocka-dev
-  visiblename: cmocka
-  version: 1.1.5
-  origversion: 1.1.5-2.1+apertis0
-  status: outdated
-  maintainers:
-    - taffit@debian.org
-    - hefee@debian.org
-- repo: apertis_v2025
-  subrepo: v2025/development
-  srcname: cmocka
-  binnames:
-    - cmocka-doc
-    - libcmocka0
-    - libcmocka-dev
-  visiblename: cmocka
-  version: 1.1.5
-  origversion: 1.1.5-2.1+apertis0
-  status: outdated
-  maintainers:
-    - taffit@debian.org
-    - hefee@debian.org
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: cmocka
-  binnames:
-    - cmocka-doc
-    - libcmocka0
-    - libcmocka-dev
-  visiblename: cmocka
-  version: 1.1.7
-  origversion: 1.1.7-3+apertis0
-  status: outdated
-  maintainers:
-    - taffit@debian.org
-    - hefee@debian.org
 - repo: apertis_v2027
   subrepo: v2027dev1/development
   srcname: cmocka
@@ -558,27 +531,37 @@
     - taffit@debian.org
     - hefee@debian.org
 - repo: arch
-  subrepo: multilib
-  srcname: lib32-cmocka
-  binname: lib32-cmocka
-  visiblename: lib32-cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1
-  status: newest
-  summary: Elegant unit testing framework for C with support for mock objects
-  licenses:
-    - Apache-2.0
-- repo: arch
   subrepo: extra
   srcname: cmocka
   binname: cmocka
   visiblename: cmocka
   version: 2.0.4
   origversion: 2.0.4-1
-  status: newest
+  status: outdated
   summary: Elegant unit testing framework for C with support for mock objects
   licenses:
     - Apache-2.0
+- repo: arch
+  subrepo: multilib
+  srcname: lib32-cmocka
+  binname: lib32-cmocka
+  visiblename: lib32-cmocka
+  version: 2.0.4
+  origversion: 2.0.4-1
+  status: outdated
+  summary: Elegant unit testing framework for C with support for mock objects
+  licenses:
+    - Apache-2.0
+- repo: crux_37
+  subrepo: opt
+  srcname: cmocka
+  visiblename: cmocka
+  version: 1.1.7
+  origversion: null
+  status: outdated
+  summary: Unit testing framework
+  maintainers:
+    - jue@crux.nu
 - repo: aur
   srcname: android-aarch64-cmocka
   binname: android-aarch64-cmocka
@@ -668,8 +651,8 @@
   srcname: cmocka
   binname: cmocka
   visiblename: cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1
+  version: 2.0.4
+  origversion: 2.0.4-1
   status: outdated
   summary: Elegant unit testing framework for C with support for mock objects
   licenses:
@@ -679,8 +662,8 @@
   srcname: lib32-cmocka
   binname: lib32-cmocka
   visiblename: lib32-cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1
+  version: 2.0.4
+  origversion: 2.0.4-1
   status: outdated
   summary: Elegant unit testing framework for C with support for mock objects
   licenses:
@@ -839,60 +822,30 @@
 - repo: chromebrew
   srcname: cmocka
   visiblename: cmocka
-  version: 2.0.4
+  version: 2.0.5
   origversion: null
   status: newest
   summary: Elegant unit testing framework for C with support for mock objects
   licenses:
     - Apache-2.0
-- repo: cygwin
+- repo: conancenter
   srcname: cmocka
-  binname: cmocka-debuginfo
-  visiblename: cmocka-debuginfo
-  version: 2.0.4
-  origversion: 2.0.4-1
-  status: newest
-  summary: C unit testing framework library
-  maintainers:
-    - brian.inglis@cygwin
-  licenses:
-    - Apache-2.0
-  categories:
-    - Debug
-- repo: cygwin
+  visiblename: cmocka
+  version: 2.0.2
+  origversion: null
+  status: outdated
+- repo: conancenter
   srcname: cmocka
-  binname: cmocka-doc
-  visiblename: cmocka-doc
-  version: 2.0.4
-  origversion: 2.0.4-1
-  status: newest
-  summary: C unit testing framework library
-  maintainers:
-    - brian.inglis@cygwin
-  licenses:
-    - Apache-2.0
-  categories:
-    - Devel
-- repo: cygwin
-  srcname: cmocka
-  binname: libcmocka-devel
-  visiblename: libcmocka-devel
-  version: 2.0.4
-  origversion: 2.0.4-1
-  status: newest
-  summary: C unit testing framework library
-  maintainers:
-    - brian.inglis@cygwin
-  licenses:
-    - Apache-2.0
-  categories:
-    - Devel
+  visiblename: cmocka
+  version: 1.1.8
+  origversion: null
+  status: legacy
 - repo: cygwin
   srcname: cmocka
   binname: libcmocka0
   visiblename: libcmocka0
-  version: 2.0.4
-  origversion: 2.0.4-1
+  version: 2.0.5
+  origversion: 2.0.5-1
   status: newest
   summary: C unit testing framework library
   maintainers:
@@ -957,9 +910,9 @@
     - libcmocka0
     - libcmocka-dev
   visiblename: cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1
-  status: outdated
+  version: 2.0.5
+  origversion: 2.0.5-1
+  status: newest
   maintainers:
     - taffit@debian.org
     - hefee@debian.org
@@ -973,8 +926,8 @@
     - libcmocka0
     - libcmocka-dev
   visiblename: cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1
+  version: 2.0.5
+  origversion: 2.0.5-1
   status: newest
   maintainers:
     - taffit@debian.org
@@ -1037,8 +990,8 @@
     - libcmocka0
     - libcmocka-dev
   visiblename: cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1
+  version: 2.0.5
+  origversion: 2.0.5-1
   status: newest
   maintainers:
     - taffit@debian.org
@@ -1197,39 +1150,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: release
-  srcname: cmocka
-  binnames:
-    - libcmocka
-    - libcmocka-devel
-    - cmocka-doc
-  visiblename: cmocka
-  version: 1.1.7
-  origversion: 1.1.7-6.fc42
-  status: legacy
-  summary: An elegant unit testing framework for C with support for mock objects
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: mingw-cmocka
-  binnames:
-    - mingw32-cmocka
-    - mingw64-cmocka
-    - mingw32-cmocka-static
-    - mingw64-cmocka-static
-  visiblename: mingw-cmocka
-  version: 1.1.0
-  origversion: 1.1.0-23.fc42
-  status: legacy
-  summary: MinGW Lightweight library to simplify and generalize unit tests for C
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: updates
   srcname: cmocka
   binnames:
@@ -1257,6 +1177,39 @@
   version: 1.1.8
   origversion: 1.1.8-1.fc42
   status: outdated
+  summary: MinGW Lightweight library to simplify and generalize unit tests for C
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: cmocka
+  binnames:
+    - libcmocka
+    - libcmocka-devel
+    - cmocka-doc
+  visiblename: cmocka
+  version: 1.1.7
+  origversion: 1.1.7-6.fc42
+  status: legacy
+  summary: An elegant unit testing framework for C with support for mock objects
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: mingw-cmocka
+  binnames:
+    - mingw32-cmocka
+    - mingw64-cmocka
+    - mingw32-cmocka-static
+    - mingw64-cmocka-static
+  visiblename: mingw-cmocka
+  version: 1.1.0
+  origversion: 1.1.0-23.fc42
+  status: legacy
   summary: MinGW Lightweight library to simplify and generalize unit tests for C
   licenses:
     - Apache-2.0
@@ -1374,8 +1327,8 @@
     - libcmocka-cmake-devel
     - cmocka-doc
   visiblename: cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1.fc46
+  version: 2.0.5
+  origversion: 2.0.5-2.fc46
   status: newest
   summary: An elegant unit testing framework for C with support for mock objects
   licenses:
@@ -1393,8 +1346,8 @@
     - mingw32-cmocka-debuginfo
     - mingw64-cmocka-debuginfo
   visiblename: mingw-cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1.fc46
+  version: 2.0.5
+  origversion: 2.0.5-1.fc46
   status: newest
   summary: MinGW Lightweight library to simplify and generalize unit tests for C
   licenses:
@@ -1407,7 +1360,7 @@
   visiblename: sysutils/cmocka
   version: 2.0.4
   origversion: null
-  status: newest
+  status: outdated
   summary: Unit testing framework for C with support for mock objects
   maintainers:
     - ports@freebsd.org
@@ -1458,7 +1411,7 @@
 - repo: homebrew
   srcname: cmocka
   visiblename: cmocka
-  version: 2.0.4
+  version: 2.0.5
   origversion: null
   status: newest
   summary: Unit testing framework for C
@@ -1477,8 +1430,8 @@
     - libcmocka0
     - libcmocka-dev
   visiblename: cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1
+  version: 2.0.4
+  origversion: 2.0.4-1
   status: outdated
   maintainers:
     - taffit@debian.org
@@ -1588,7 +1541,7 @@
   visiblename: cmocka
   version: 2.0.4
   origversion: 2.0.4-1.mga11
-  status: newest
+  status: outdated
   summary: Lightweight library to simplify and generalize unit tests for C
   licenses:
     - ASL 2.0
@@ -1616,13 +1569,46 @@
   summary: Elegant unit testing framework for C with support for mock objects
   licenses:
     - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: cmocka
+  binname: cmocka
+  visiblename: cmocka
+  version: 2.0.4
+  origversion: 2.0.4-1
+  status: outdated
+  summary: Elegant unit testing framework for C with support for mock objects
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: multilib
+  srcname: lib32-cmocka
+  binname: lib32-cmocka
+  visiblename: lib32-cmocka
+  version: 2.0.4
+  origversion: 2.0.4-1
+  status: outdated
+  summary: Elegant unit testing framework for C with support for mock objects
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: cmocka
+  binname: cmocka
+  visiblename: cmocka
+  version: 2.0.4
+  origversion: 2.0.4-1
+  status: outdated
+  summary: Elegant unit testing framework for C with support for mock objects
+  licenses:
+    - Apache-2.0
 - repo: msys2_clang64
   srcname: mingw-w64-cmocka
   binname: mingw-w64-clang-x86_64-cmocka
   visiblename: mingw-w64-clang-x86_64-cmocka
   version: 2.0.4
   origversion: 2.0.4-1
-  status: newest
+  status: outdated
   summary: Unit testing framework for C (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -1632,7 +1618,7 @@
   visiblename: mingw-w64-clang-aarch64-cmocka
   version: 2.0.4
   origversion: 2.0.4-1
-  status: newest
+  status: outdated
   summary: Unit testing framework for C (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -1643,7 +1629,7 @@
   visiblename: mingw-w64-x86_64-cmocka
   version: 2.0.4
   origversion: 2.0.4-1
-  status: newest
+  status: outdated
   summary: Unit testing framework for C (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -1653,7 +1639,7 @@
   visiblename: mingw-w64-ucrt-x86_64-cmocka
   version: 2.0.4
   origversion: 2.0.4-1
-  status: newest
+  status: outdated
   summary: Unit testing framework for C (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -1886,8 +1872,8 @@
     - libcmocka
     - libcmocka-devel
   visiblename: cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1mamba
+  version: 2.0.5
+  origversion: 2.0.5-1mamba
   status: newest
   summary: An elegant unit testing framework for C with support for mock objects
   maintainers:
@@ -1984,8 +1970,8 @@
     - libcmocka-doc
     - libcmocka-cmake-devel
   visiblename: cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1.5
+  version: 2.0.4
+  origversion: 2.0.4-1.1
   status: outdated
   summary: Lightweight library to simplify and generalize unit tests for C
   licenses:
@@ -2092,13 +2078,27 @@
   binname: cmocka
   visiblename: devel/cmocka
   version: 2.0.2
-  origversion: null
+  origversion: 2.0.2nb1
   status: outdated
   summary: Unit testing framework for C supporting mock objects
   maintainers:
     - pkgsrc-users@netbsd.org
   categories:
     - devel
+- repo: pld
+  srcname: cmocka
+  visiblename: cmocka
+  version: 2.0.2
+  origversion: 2.0.2-1
+  status: outdated
+- repo: ptxdist
+  srcname: cmocka
+  visiblename: cmocka
+  version: 1.1.8
+  origversion: null
+  status: outdated
+  licenses:
+    - Apache-2.0
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: cmocka
@@ -2171,9 +2171,9 @@
     - libcmocka0
     - libcmocka-dev
   visiblename: cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1
-  status: outdated
+  version: 2.0.5
+  origversion: 2.0.5-1
+  status: newest
   maintainers:
     - taffit@debian.org
     - hefee@debian.org
@@ -2315,7 +2315,7 @@
   srcname: lib/cmocka
   binname: lib/cmocka
   visiblename: lib/cmocka
-  version: 2.0.4
+  version: 2.0.5
   origversion: null
   status: newest
   maintainers:
@@ -2326,7 +2326,7 @@
   srcname: lib/cmocka
   binname: lib/cmocka
   visiblename: lib/cmocka
-  version: 2.0.4
+  version: 2.0.5
   origversion: null
   status: newest
   maintainers:
@@ -2336,7 +2336,7 @@
 - repo: t2
   srcname: cmocka
   visiblename: cmocka
-  version: 2.0.4
+  version: 2.0.5
   origversion: null
   status: newest
   summary: An elegant unit testing framework for C with support for mock objects
@@ -2350,7 +2350,7 @@
   srcname: cmocka
   binname: cmocka
   visiblename: cmocka
-  version: 2.0.4
+  version: 2.0.5
   origversion: null
   status: newest
   summary: cmocka is an unit testing framework for C
@@ -2524,24 +2524,8 @@
     - libcmocka0
     - libcmocka-dev
   visiblename: cmocka
-  version: 2.0.2
-  origversion: 2.0.2-1
-  status: outdated
-  maintainers:
-    - taffit@debian.org
-    - hefee@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
-  srcname: cmocka
-  binnames:
-    - cmocka-doc
-    - libcmocka0
-    - libcmocka-dev
-  visiblename: cmocka
-  version: 2.0.4
-  origversion: 2.0.4-1
+  version: 2.0.5
+  origversion: 2.0.5-1
   status: newest
   maintainers:
     - taffit@debian.org
@@ -2551,7 +2535,7 @@
 - repo: vcpkg
   srcname: cmocka
   visiblename: cmocka
-  version: 2.0.4
+  version: 2.0.5
   origversion: null
   status: newest
   summary: An elegant unit testing framework for C with support for mock objects
